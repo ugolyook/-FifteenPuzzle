@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="2044ce12-139e-4a81-ac71-0b1752f2056e" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.idea/libraries/jackson_dataformat_xml_2_17_2.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/java/com/sveta/game/Application.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/java/com/sveta/game/Controller.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/java/com/sveta/game/Utils/TextUtils.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/resources/com.sveta.game/game.fxml" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="package-info" />
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0535601842382516" />
+      <entry key="MS500" value="2.7746958304171816" />
+      <entry key="S2" value="6.652371002059693" />
+      <entry key="S5" value="9.064736342147347" />
+      <entry key="S10" value="10.348156393638408" />
+      <entry key="S30" value="12.163528742277636" />
+      <entry key="S60" value="13.479768413213593" />
+      <entry key="M2" value="14.844541463102022" />
+      <entry key="M5" value="17.188556772777698" />
+      <entry key="M10" value="19.240774673775842" />
+      <entry key="M15" value="20.951248187125756" />
+      <entry key="M30" value="30.396888796076638" />
+      <entry key="H1" value="60.524068255528846" />
+      <entry key="H2" value="113.18181225621741" />
+      <entry key="H4" value="169.58479288744695" />
+      <entry key="D1" value="250.16332452348126" />
+      <entry key="W1" value="268.7342090368826" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="3.0119215868654127E-213" />
+      <entry key="MS500" value="3.13161765084435E-43" />
+      <entry key="S2" value="2.3656047472739563E-11" />
+      <entry key="S5" value="5.61793711051603E-5" />
+      <entry key="S10" value="0.0074952899629039905" />
+      <entry key="S30" value="0.19626636403788122" />
+      <entry key="S60" value="0.48731677103328597" />
+      <entry key="M2" value="1.1400971800156292" />
+      <entry key="M5" value="3.0363192156032013" />
+      <entry key="M10" value="4.808489740677601" />
+      <entry key="M15" value="6.155844790250854" />
+      <entry key="M30" value="11.859680712396163" />
+      <entry key="H1" value="26.40354854304911" />
+      <entry key="H2" value="49.17173208029266" />
+      <entry key="H4" value="72.51028411591044" />
+      <entry key="D1" value="105.2037670927321" />
+      <entry key="W1" value="112.68561154672395" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.9756748947514094" />
+      <entry key="MS500" value="2.731704242444774" />
+      <entry key="S2" value="6.626681195385745" />
+      <entry key="S5" value="9.049797733861599" />
+      <entry key="S10" value="10.345613692690602" />
+      <entry key="S30" value="12.347060481132669" />
+      <entry key="S60" value="13.953423214994888" />
+      <entry key="M2" value="15.96863835497462" />
+      <entry key="M5" value="20.207263583302513" />
+      <entry key="M10" value="24.03510213227916" />
+      <entry key="M15" value="27.094197583923375" />
+      <entry key="M30" value="42.24044653217055" />
+      <entry key="H1" value="86.9059835496967" />
+      <entry key="H2" value="162.33150770451465" />
+      <entry key="H4" value="242.07802455897416" />
+      <entry key="D1" value="355.36277959963957" />
+      <entry key="W1" value="381.419155363597" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 3,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3MNI6TomQ93LwCaZ3vqSumRZYuw" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Application.Application.executor": "Run",
+    "Application.Unnamed.executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "git-widget-placeholder": "master",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "/home/svetlana/IdeaProjects/fifteenPuzzle",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "onboarding.tips.debug.path": "/home/svetlana/IdeaProjects/Game/src/Main.java",
+    "project.structure.last.edited": "Modules",
+    "project.structure.proportion": "0.15",
+    "project.structure.side.proportion": "0.2"
+  }
+}]]></component>
+  <component name="RunManager">
+    <configuration name="Application" type="Application" factoryName="Application" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="com.sveta.game.Application" />
+      <module name="FifteenPuzzle" />
+      <option name="VM_PARAMETERS" value="--module-path $USER_HOME$/javafx-sdk-21.0.2/lib --add-modules javafx.controls,javafx.fxml --enable-native-access=javafx.graphics" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-ac68fc9d2b05-intellij.indexing.shared.core-IU-263.7307.200" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="2044ce12-139e-4a81-ac71-0b1752f2056e" name="Changes" comment="" />
+      <created>1795184425860</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1795184425860</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>
