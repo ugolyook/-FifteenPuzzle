@@ -1,0 +1,11 @@
+com/sveta/game/view/GameDialogs.class
+com/sveta/game/model/Leaderboard.class
+com/sveta/game/model/record/GameResult.class
+com/sveta/game/model/Game.class
+com/sveta/game/Application.class
+com/sveta/game/model/ResultsStorage.class
+com/sveta/game/Controller.class
+com/sveta/game/model/ResultsStorage$1.class
+com/sveta/game/view/BoardView.class
+com/sveta/game/Utils/TextUtils.class
+com/sveta/game/model/record/GameSettings.class

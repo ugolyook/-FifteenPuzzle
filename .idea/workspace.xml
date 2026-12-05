@@ -5,19 +5,24 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="2044ce12-139e-4a81-ac71-0b1752f2056e" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.idea/libraries/jackson_annotations_2_17_2.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/java/com/sveta/game/model/Game.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/java/com/sveta/game/model/Leaderboard.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/java/com/sveta/game/model/ResultsStorage.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/java/com/sveta/game/model/record/GameResult.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/java/com/sveta/game/model/record/GameSettings.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/java/com/sveta/game/view/BoardView.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/java/com/sveta/game/view/GameDialogs.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/libraries/jackson_annotations_2_17_2.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/libraries/jackson_dataformat_xml_2_17_2.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/modules.xml" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/FifteenPuzzle.iml" beforeDir="false" afterPath="$PROJECT_DIR$/FifteenPuzzle.iml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/java/com/sveta/game/Controller.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/java/com/sveta/game/Controller.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/java/com/sveta/game/Utils/TextUtils.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/java/com/sveta/game/Utils/TextUtils.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/resources/com.sveta.game/game.fxml" beforeDir="false" afterPath="$PROJECT_DIR$/src/resources/com.sveta.game/game.fxml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/FifteenPuzzle.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/java/com/sveta/game/Application.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/sveta/game/Application.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/java/com/sveta/game/Controller.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/sveta/game/Controller.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/java/com/sveta/game/Utils/TextUtils.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/sveta/game/Utils/TextUtils.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/java/com/sveta/game/model/Game.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/sveta/game/model/Game.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/java/com/sveta/game/model/Leaderboard.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/sveta/game/model/Leaderboard.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/java/com/sveta/game/model/ResultsStorage.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/sveta/game/model/ResultsStorage.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/java/com/sveta/game/model/record/GameResult.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/sveta/game/model/record/GameResult.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/java/com/sveta/game/model/record/GameSettings.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/sveta/game/model/record/GameSettings.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/java/com/sveta/game/view/BoardView.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/sveta/game/view/BoardView.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/java/com/sveta/game/view/GameDialogs.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/sveta/game/view/GameDialogs.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/resources/com.sveta.game/game.fxml" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/com.sveta.game/game.fxml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -37,61 +42,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.3131610349476621" />
-      <entry key="MS500" value="2.5372457488647804" />
-      <entry key="S2" value="4.241708534137496" />
-      <entry key="S5" value="5.148121373645194" />
-      <entry key="S10" value="5.543993285978318" />
-      <entry key="S30" value="5.860157470823802" />
-      <entry key="S60" value="6.108410300426553" />
-      <entry key="M2" value="6.623758899749794" />
-      <entry key="M5" value="8.004534862137344" />
-      <entry key="M10" value="10.509607050195305" />
-      <entry key="M15" value="13.894599359278187" />
-      <entry key="M30" value="26.012412920001132" />
-      <entry key="H1" value="54.852552638727154" />
-      <entry key="H2" value="109.05784377503345" />
-      <entry key="H4" value="173.77386243159552" />
-      <entry key="D1" value="275.09806496629244" />
-      <entry key="W1" value="299.6428147018307" />
+      <entry key="MS100" value="1.1414861883283278" />
+      <entry key="MS500" value="2.295270028942636" />
+      <entry key="S2" value="4.36978524318164" />
+      <entry key="S5" value="7.3510699979978975" />
+      <entry key="S10" value="12.001713125128292" />
+      <entry key="S30" value="27.183147211477824" />
+      <entry key="S60" value="40.322005519831734" />
+      <entry key="M2" value="51.46981144667079" />
+      <entry key="M5" value="60.87675711788272" />
+      <entry key="M10" value="66.17839467620057" />
+      <entry key="M15" value="70.05188701015378" />
+      <entry key="M30" value="81.74717058935197" />
+      <entry key="H1" value="109.08594749491812" />
+      <entry key="H2" value="162.81369783269065" />
+      <entry key="H4" value="230.14658084837455" />
+      <entry key="D1" value="339.95989146899586" />
+      <entry key="W1" value="367.1524990876531" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
       <entry key="MS500" value="0.0" />
-      <entry key="S2" value="2.3586547237257877E-84" />
-      <entry key="S5" value="3.562281642426071E-34" />
-      <entry key="S10" value="2.036229235968661E-17" />
-      <entry key="S30" value="4.6555008343015115E-6" />
-      <entry key="S60" value="0.004300728645192353" />
-      <entry key="M2" value="0.14238664341312737" />
-      <entry key="M5" value="1.207166896239895" />
-      <entry key="M10" value="2.7276323227784114" />
-      <entry key="M15" value="4.077348217494262" />
-      <entry key="M30" value="8.638491986392363" />
-      <entry key="H1" value="20.72348988643532" />
-      <entry key="H2" value="43.48865051222277" />
-      <entry key="H4" value="70.14668821073789" />
-      <entry key="D1" value="111.32314929618526" />
-      <entry key="W1" value="121.24097830451413" />
+      <entry key="S2" value="1.1224478778378243E-297" />
+      <entry key="S5" value="1.6700480931572436E-119" />
+      <entry key="S10" value="4.4088673386538257E-60" />
+      <entry key="S30" value="2.7955452713332847E-20" />
+      <entry key="S60" value="3.3326683878919966E-10" />
+      <entry key="M2" value="3.963640728849883E-5" />
+      <entry key="M5" value="0.045668561224473485" />
+      <entry key="M10" value="0.5305310838062813" />
+      <entry key="M15" value="1.3687615821039696" />
+      <entry key="M30" value="5.005102048855511" />
+      <entry key="H1" value="15.774310838100343" />
+      <entry key="H2" value="37.94195301264173" />
+      <entry key="H4" value="65.52077821186379" />
+      <entry key="D1" value="110.06455019923938" />
+      <entry key="W1" value="121.04420447990023" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="1.1666167892744383" />
-      <entry key="MS500" value="2.4045024606559595" />
-      <entry key="S2" value="4.174749895516333" />
-      <entry key="S5" value="5.11394529575092" />
-      <entry key="S10" value="5.525257492214879" />
-      <entry key="S30" value="5.852879599538027" />
-      <entry key="S60" value="6.106597671111012" />
-      <entry key="M2" value="6.757907857625084" />
-      <entry key="M5" value="9.197743978060176" />
-      <entry key="M10" value="13.22215038212794" />
-      <entry key="M15" value="17.956796606839376" />
-      <entry key="M30" value="34.63490827454068" />
-      <entry key="H1" value="75.55682411547548" />
-      <entry key="H2" value="152.5258651904356" />
-      <entry key="H4" value="243.90349039005326" />
-      <entry key="D1" value="386.4165606972762" />
-      <entry key="W1" value="420.88306444163175" />
+      <entry key="MS100" value="1.059422842837007" />
+      <entry key="MS500" value="2.25840519724971" />
+      <entry key="S2" value="4.349977858440552" />
+      <entry key="S5" value="7.3384639055168845" />
+      <entry key="S10" value="11.992146750577058" />
+      <entry key="S30" value="27.17601675826099" />
+      <entry key="S60" value="40.316469403116294" />
+      <entry key="M2" value="51.466185087862804" />
+      <entry key="M5" value="60.920127901819306" />
+      <entry key="M10" value="66.70504540938461" />
+      <entry key="M15" value="71.4149177681274" />
+      <entry key="M30" value="86.74267454942165" />
+      <entry key="H1" value="124.8454629126106" />
+      <entry key="H2" value="200.73756900573844" />
+      <entry key="H4" value="295.6513818215454" />
+      <entry key="D1" value="450.0198336910019" />
+      <entry key="W1" value="488.19597518140415" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -116,12 +121,14 @@
     "kotlin-language-version-configured": "true",
     "last_opened_file_path": "/home/svetlana/IdeaProjects/RW-System/lib/jackson-annotations-2.17.2.jar",
     "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.jshint": "true",
     "node.js.detected.package.tslint": "true",
     "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.jshint": "",
     "node.js.selected.package.tslint": "(autodetect)",
     "nodejs_package_manager_path": "npm",
     "onboarding.tips.debug.path": "/home/svetlana/IdeaProjects/Game/src/Main.java",
-    "project.structure.last.edited": "Modules",
+    "project.structure.last.edited": "Libraries",
     "project.structure.proportion": "0.15",
     "project.structure.side.proportion": "0.2"
   }
